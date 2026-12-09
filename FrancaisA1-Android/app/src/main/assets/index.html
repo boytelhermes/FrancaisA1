@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="utf-8">
+<title>Français A1 · اپ آموزشی زبان فرانسه</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2B59C3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+<style>
+:root{
+  --bg:#EEF2F8;--card:#FFFFFF;--ink:#14213D;--mute:#5B6785;--line:#D5DCEA;
+  --blue:#2B59C3;--blueSoft:#E4ECFF;--blueInk:#FFFFFF;
+  --ok:#1F8A5B;--okBg:#DDF3E8;--no:#C4343F;--noBg:#FBE2E4;
+  --gold:#E8A33D;--shadow:0 8px 24px rgba(20,33,61,.08);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1120;--card:#151F38;--ink:#EAF0FF;--mute:#9AA6C6;--line:#263354;
+    --blue:#7DA2FF;--blueSoft:#1D2B4D;--blueInk:#0B1120;
+    --ok:#5FD39B;--okBg:#143629;--no:#FF8089;--noBg:#3D1C26;
+    --shadow:0 8px 28px rgba(0,0,0,.35);color-scheme:dark
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1120;--card:#151F38;--ink:#EAF0FF;--mute:#9AA6C6;--line:#263354;
+  --blue:#7DA2FF;--blueSoft:#1D2B4D;--blueInk:#0B1120;
+  --ok:#5FD39B;--okBg:#143629;--no:#FF8089;--noBg:#3D1C26;
+  --shadow:0 8px 28px rgba(0,0,0,.35);color-scheme:dark
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:'Vazirmatn',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;transition:background .3s,color .3s}
+html{background:linear-gradient(165deg,#DCE8FC 0%,#F7EFE5 55%,#E9EFF9 100%)}
+:root[data-theme="dark"] html{background:linear-gradient(165deg,#090E1C 0%,#131C33 60%,#0D1426 100%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) html{background:linear-gradient(165deg,#090E1C 0%,#131C33 60%,#0D1426 100%)}}
+
+/* المان‌های تصویری پس‌زمینه (ایفل، کرواسان، گربه، باگت، کاراکتر فرانسوی) */
+.bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg svg{position:absolute;opacity:.38;filter:drop-shadow(0 6px 14px rgba(20,33,61,.12));transition:transform .4s ease}
+:root[data-theme="dark"] .bg svg{opacity:.25}
+.eif{width:130px;right:-10px;top:64px}
+.cro{width:125px;left:-18px;top:95px;transform:rotate(-14deg)}
+.bag{width:140px;right:-22px;bottom:85px;transform:rotate(24deg)}
+.cat{width:115px;left:4px;bottom:82px}
+.par{width:110px;left:50%;transform:translateX(-50%);bottom:76px;opacity:.22 !important}
+
+main{position:relative;z-index:1;max-width:580px;margin:0 auto;padding:10px 16px 104px}
+.fr{font-family:'Fraunces',Georgia,'Times New Roman',serif}
+.fa{direction:rtl;unicode-bidi:isolate}
+
+/* هدر */
+header#top{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid color-mix(in srgb,var(--line) 50%,transparent);max-width:580px;margin:0 auto}
+.brand{font-size:19px;font-weight:700;display:flex;align-items:center;gap:8px}
+.h-actions{display:flex;align-items:center;gap:8px}
+.icon-btn{width:36px;height:36px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;font-size:16px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.icon-btn:active{transform:scale(.94)}
+#pg{display:flex;flex-direction:column;align-items:flex-end;gap:4px;border:1px solid var(--line);background:var(--card);border-radius:12px;color:var(--ink);font:inherit;padding:5px 10px;cursor:pointer}
+#pg b{font-size:13px;color:var(--blue)}
+#pg i{display:block;width:72px;height:7px;border-radius:99px;background:var(--line);overflow:hidden}
+#pg u{display:block;height:100%;width:0;background:linear-gradient(90deg,#2B59C3,#2FB574);transition:width .5s;text-decoration:none}
+
+h1{font-size:21px;margin:6px 0 14px;display:flex;justify-content:space-between;align-items:center}
+h1 small{font-size:13px;color:var(--mute);font-weight:600;background:var(--card);padding:4px 10px;border-radius:99px;border:1px solid var(--line)}
+select,input.search{width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px;margin-bottom:12px;box-shadow:0 2px 10px rgba(20,33,61,.04)}
+
+/* کارت اصلی و استیج */
+.stage{background:linear-gradient(145deg,var(--card),color-mix(in srgb,var(--blueSoft) 42%,var(--card)));border:1px solid color-mix(in srgb,var(--blue) 22%,var(--line));border-radius:30px;min-height:340px;padding:34px 24px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;cursor:pointer;position:relative;user-select:none;box-shadow:0 16px 38px rgba(20,33,61,.10);transition:transform .15s}
+.stage:active{transform:scale(.99)}
+.quiz-word-stage{min-height:220px;margin-bottom:8px}
+.stage .tag{position:absolute;top:14px;left:16px;font-size:12px;font-weight:700;color:var(--blue);background:var(--blueSoft);padding:3px 10px;border-radius:99px}
+.stage .box{position:absolute;top:14px;right:16px;font-size:12px;color:var(--mute);font-weight:600}
+.word{font-size:clamp(38px,9vw,48px);line-height:1.25;margin:18px 0 0;letter-spacing:.2px}
+.trans{font-size:clamp(27px,6vw,32px);margin:22px 0 0;color:var(--blue);font-weight:800;line-height:1.5;padding:8px 18px;border-radius:18px;background:var(--blueSoft);max-width:100%}
+.hint{font-size:15px;color:var(--mute);margin-top:22px;line-height:1.7;padding:9px 16px;border-radius:99px;background:color-mix(in srgb,var(--bg) 75%,transparent)}
+
+.row{display:flex;gap:10px;margin-top:12px}
+.btn{flex:1;padding:14px;border-radius:16px;border:0;font:inherit;font-size:15px;font-weight:700;cursor:pointer;transition:transform .12s,opacity .2s}
+.btn:active{transform:scale(.97)}
+.btn.no{background:var(--noBg);color:var(--no)}.btn.ok{background:var(--okBg);color:var(--ok)}.btn.pri{background:var(--blue);color:var(--blueInk)}
+.btn[disabled]{opacity:.35;pointer-events:none}
+
+.opts{display:grid;gap:10px;margin-top:14px}
+.opt{padding:14px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px;text-align:center;direction:rtl;cursor:pointer;box-shadow:0 2px 8px rgba(20,33,61,.04)}
+.opt.ok{background:var(--okBg);border-color:var(--ok);color:var(--ok);font-weight:700}.opt.no{background:var(--noBg);border-color:var(--no);color:var(--no)}
+.opt.ltr{direction:ltr}
+
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 16px}
+.bar i{display:block;height:100%;background:var(--blue);transition:width .3s}
+.pl{display:flex;justify-content:space-between;font-size:14px;font-weight:600}
+.score{font-size:54px;text-align:center;margin:24px 0 6px;font-weight:700;color:var(--blue)}
+
+/* نوار ناوبری پایین */
+nav{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom,0px);z-index:10}
+nav button{flex:1;padding:10px 2px 9px;border:0;background:none;color:var(--mute);font:inherit;font-size:11px;cursor:pointer;transition:color .2s}
+nav button b{display:block;font-size:14px;margin-bottom:2px}
+nav button[aria-current="true"]{color:var(--blue);box-shadow:inset 0 3px 0 var(--blue)}
+
+.ghost{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:10px 14px;font:inherit;font-size:14px;cursor:pointer}
+.sent{font-size:21px;line-height:1.5;margin:0}.sent u{display:inline-block;min-width:64px;border-bottom:2px solid var(--blue);text-decoration:none;color:var(--blue);font-weight:700}
+.gt{font-size:12px;color:var(--blue);background:var(--blueSoft);padding:3px 10px;border-radius:99px;position:absolute;top:14px;left:16px;font-weight:700}
+.expl{margin-top:12px;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:15px;line-height:1.7;direction:rtl;box-shadow:var(--shadow)}
+.slot{min-height:56px;border-bottom:2px dashed var(--blue);display:flex;flex-wrap:wrap;gap:8px;padding:8px 0;margin-top:14px;direction:ltr}
+.bank{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;direction:ltr}
+.chip{padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px;cursor:pointer}
+
+.seg{display:flex;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px;background:var(--card)}
+.seg button{flex:1;padding:10px;border:0;background:transparent;color:var(--mute);font:inherit;font-size:14px;cursor:pointer}.seg button.on{background:var(--blue);color:var(--blueInk);font-weight:700}
+
+details.ls{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;box-shadow:0 2px 10px rgba(20,33,61,.05)}
+details.ls summary{padding:14px 16px;font-weight:700;cursor:pointer;direction:rtl;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.ls summary::after{content:'▾';color:var(--mute);transition:transform .2s}
+details.ls[open] summary::after{transform:rotate(180deg)}
+.lb{padding:0 16px 14px;font-size:15px;line-height:1.8;direction:rtl}.lb p{margin:6px 0}
+
+.tb{border-collapse:collapse;direction:ltr;width:100%;margin:8px 0;font-size:14px}.tb th,.tb td{border:1px solid var(--line);padding:6px 8px;text-align:left}.tb th{background:var(--bg)}
+.qi{margin:14px 0}.qi label{display:block;font-size:15px;margin-bottom:6px;direction:ltr;line-height:1.5}
+.tx{width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px}
+.ro{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin:6px 0;background:var(--card);direction:ltr;cursor:pointer}
+.txt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;line-height:1.75;direction:ltr;margin:8px 0;box-shadow:var(--shadow)}
+.sec{font-weight:700;margin:22px 0 6px;color:var(--blue);font-size:16px}
+.bad{border-inline-start:4px solid var(--no);padding:10px 12px;margin:8px 0;background:var(--card);border-radius:10px;direction:ltr;font-size:14px;line-height:1.6}
+
+/* لیست واژگان (Lexique) */
+.lex-item{display:flex;flex-direction:column;align-items:stretch;gap:9px;background:linear-gradient(145deg,var(--card),color-mix(in srgb,var(--blueSoft) 30%,var(--card)));border:1px solid color-mix(in srgb,var(--blue) 18%,var(--line));border-radius:20px;padding:17px 19px;margin-bottom:12px;box-shadow:0 8px 22px rgba(20,33,61,.07)}
+.lex-fr{font-weight:800;font-size:25px;direction:ltr;display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--ink)}
+.lex-fa{font-size:17px;color:var(--blue);font-weight:700;margin-top:4px}
+.lex-badge{font-size:11px;padding:4px 10px;border-radius:99px;background:var(--blueSoft);color:var(--blue);font-weight:700;white-space:nowrap}
+
+/* نوار کاراکترهای فرانسوی (Accent Bar) */
+.acc-bar{position:sticky;bottom:68px;z-index:8;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(8px);padding:8px;border-radius:14px;border:1px solid var(--line);margin:10px 0;box-shadow:var(--shadow);direction:ltr}
+.acc-bar button{padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-family:'Fraunces',serif;font-size:16px;font-weight:600;cursor:pointer}
+.acc-bar button:active{background:var(--blue);color:#fff}
+
+/* بخش Lire · خواندن و درک متن */
+.rd-row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.rd-row:last-child{border-bottom:0}
+.rd p{margin:2px 0}.rd .f{direction:ltr;font-weight:700;font-size:16px}.rd .a{color:var(--mute);font-size:14px}
+
+/* پاپ‌آپ فکت روزانه (Le saviez-vous ?) */
+.modal-back{position:fixed;inset:0;background:rgba(11,17,32,.62);backdrop-filter:blur(6px);z-index:50;display:grid;place-items:center;padding:18px;animation:fadeIn .25s ease}
+.modal-card{background:var(--card);border:1px solid var(--line);border-radius:26px;max-width:420px;width:100%;padding:24px 22px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative;animation:popUp .3s cubic-bezier(.18,.89,.32,1.28)}
+.modal-pill{display:inline-flex;align-items:center;gap:6px;background:var(--blueSoft);color:var(--blue);font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px;margin-bottom:12px}
+.modal-title{font-size:19px;font-weight:800;margin:0 0 10px;color:var(--ink)}
+.modal-body{font-size:15px;line-height:1.8;color:var(--ink);margin:0 0 16px;direction:rtl}
+.modal-ex{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:18px;direction:ltr;font-size:16px;font-weight:600;color:var(--blue);display:flex;justify-content:space-between;align-items:center;gap:8px}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popUp{from{transform:scale(.88) translateY(14px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
+
+/* صفحهٔ آغازین: جزیره‌های یادگیری */
+body.home-active{background:#dceef4}
+body.home-active html{background:#dceef4}
+body.home-active header#top{background:rgba(238,246,250,.82);border-color:rgba(255,255,255,.5)}
+.home-world{position:relative;isolation:isolate;overflow:hidden;min-height:calc(100svh - 70px);margin:0 -16px -104px;padding:24px 18px 120px;background:linear-gradient(180deg,#9ed8e8 0%,#6db9d3 45%,#328eaf 100%);color:#12334a;border-radius:28px 28px 0 0}
+.home-world:before,.home-world:after{content:"";position:absolute;z-index:-1;left:-12%;width:125%;height:100px;border-radius:50%;background:rgba(255,255,255,.13);transform:rotate(-5deg)}
+.home-world:before{top:34%;}.home-world:after{top:70%;left:-8%;background:rgba(255,255,255,.09);transform:rotate(4deg)}
+.home-head{text-align:center;padding:12px 8px 22px;color:#10334a}
+.home-kicker{display:inline-block;padding:5px 13px;border-radius:99px;background:rgba(255,255,255,.55);font-size:12px;font-weight:800;letter-spacing:.5px}
+.home-head h1{display:block;font-size:27px;margin:12px 0 4px;color:#10334a}
+.home-head p{margin:0;font-size:13px;color:#24536a}
+.island-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;max-width:520px;margin:0 auto}
+.island{position:relative;min-height:146px;border:0;border-radius:22px;background:rgba(255,255,255,.22);color:#12334a;padding:12px 8px 14px;cursor:pointer;backdrop-filter:blur(4px);box-shadow:0 8px 20px rgba(13,62,86,.12);transition:transform .18s,background .18s}
+.island:nth-child(2n){transform:translateY(17px)}.island:active{transform:scale(.96)}
+.island-land{height:78px;width:112px;max-width:90%;margin:0 auto 8px;position:relative;display:grid;place-items:center;border-radius:48% 52% 42% 58% / 54% 44% 56% 46%;background:linear-gradient(155deg,#d9d89a 0%,#a8c77e 42%,#6eaa78 100%);box-shadow:inset 0 -7px 0 rgba(53,115,75,.18),0 9px 0 rgba(20,89,116,.15);font-size:34px}
+.island-land:before{content:"";position:absolute;inset:8px 12px auto;height:14px;border-radius:50%;background:rgba(255,255,255,.22)}
+.island-name{display:block;font-weight:800;font-size:15px}.island-sub{display:block;font-size:11px;color:#28566b;margin-top:1px}
+.home-start{display:block;margin:38px auto 0;border:1px solid rgba(255,255,255,.6);border-radius:999px;background:#fff;color:#24536a;padding:11px 22px;font:inherit;font-weight:800;box-shadow:0 8px 20px rgba(13,62,86,.15);cursor:pointer}
+.home-note{text-align:center;font-size:11px;color:#e9f8fc;margin:14px 0 0}
+body.home-active nav{display:none}
+body.home-active #factBtn,body.home-active #pg{display:none}
+#homeBtn{display:none}body:not(.home-active) #homeBtn{display:grid}
+@media(min-width:520px){.island-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 16px}.island:nth-child(2n){transform:none}.island:nth-child(3n + 2){transform:translateY(20px)}}
+</style>
+</head>
+<body>
+
+<!-- پس‌زمینه هنری فرانسوی: برج ایفل، کرواسان، گربه پاریسی، نان باگت و شخصیت فرانسوی با کلاه بره -->
+<div class="bg">
+  <svg class="eif" viewBox="0 0 120 200">
+    <path d="M60 6 L64 48 L72 48 L82 125 L106 192 L86 192 L74 155 L46 155 L34 192 L14 192 L38 125 L48 48 L56 48 Z" fill="#4B5D82"/>
+    <path d="M44 48 H76 M38 88 H82 M33 125 H87 M42 155 H78" stroke="#F7EFE5" stroke-width="4" stroke-linecap="round"/>
+    <path d="M48 155 Q60 125 72 155" fill="#F7EFE5"/>
+    <circle cx="60" cy="6" r="4" fill="#E8A33D"/>
+  </svg>
+
+  <svg class="cro" viewBox="0 0 140 80">
+    <path d="M10 58 Q6 22 46 12 Q70 7 94 12 Q134 22 130 58 Q118 50 108 58 Q98 28 70 28 Q42 28 32 58 Q22 50 10 58Z" fill="#E8A33D"/>
+    <path d="M46 14 L38 46 M70 11 L70 36 M94 14 L102 46" stroke="#B56E18" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </svg>
+
+  <svg class="bag" viewBox="0 0 160 60">
+    <rect x="8" y="14" width="144" height="32" rx="16" fill="#DFA048" stroke="#B6731E" stroke-width="3"/>
+    <path d="M34 18 L48 36 M62 18 L76 36 M90 18 L104 36 M118 18 L132 36" stroke="#9C5D12" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+
+  <svg class="cat" viewBox="0 0 110 115">
+    <path d="M22 48 L26 18 L46 36 Q55 34 64 36 L84 18 L88 48 Q98 64 90 82 Q80 104 55 104 Q30 104 20 82 Q12 64 22 48Z" fill="#F2A65A"/>
+    <ellipse cx="62" cy="22" rx="26" ry="11" transform="rotate(-12 62 22)" fill="#C4343F"/>
+    <path d="M64 11 L68 5" stroke="#C4343F" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="41" cy="60" r="5" fill="#222"/><circle cx="69" cy="60" r="5" fill="#222"/>
+    <circle cx="42.5" cy="58.5" r="1.6" fill="#fff"/><circle cx="70.5" cy="58.5" r="1.6" fill="#fff"/>
+    <path d="M51 70 L59 70 L55 75Z" fill="#E0576B"/>
+    <path d="M55 75 Q49 84 43 78 M55 75 Q61 84 67 78" stroke="#222" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M14 68 L33 72 M14 78 L33 76 M96 68 L77 72 M96 78 L77 76" stroke="#222" stroke-width="1.6"/>
+  </svg>
+
+  <svg class="par" viewBox="0 0 120 130">
+    <circle cx="60" cy="56" r="24" fill="#F7D3BA"/>
+    <ellipse cx="56" cy="33" rx="28" ry="11" transform="rotate(-10 56 33)" fill="#1E293B"/>
+    <circle cx="52" cy="54" r="3" fill="#1E293B"/><circle cx="68" cy="54" r="3" fill="#1E293B"/>
+    <path d="M52 66 Q60 72 68 66" stroke="#C4343F" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M26 122 Q28 86 60 86 Q92 86 94 122 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+    <path d="M32 98 H88 M29 109 H91" stroke="#2B59C3" stroke-width="4"/>
+    <path d="M48 86 L60 98 L72 86" fill="#C4343F"/>
+  </svg>
+</div>
+
+<header id="top">
+  <span class="brand fr">
+    <svg viewBox="0 0 100 100" width="28" height="28">
+      <circle cx="50" cy="50" r="46" fill="#2B59C3"/>
+      <path d="M50 16 L54 42 L60 42 L68 76 L80 86 L68 86 L60 70 L40 70 L32 86 L20 86 L32 76 L40 42 L46 42 Z" fill="#fff"/>
+    </svg>
+    Français A1
+  </span>
+  <div class="h-actions">
+    <button class="icon-btn" id="homeBtn" title="بازگشت به جزیره‌ها" aria-label="صفحهٔ اصلی">🏝️</button>
+    <button class="icon-btn" id="factBtn" title="نکته و فکت فرانسوی" aria-label="نکته فرانسوی">💡</button>
+    <button class="icon-btn" id="themeBtn" title="تغییر تم روشن/تیره" aria-label="تغییر تم">🌓</button>
+    <button id="pg" aria-label="Progrès"><b id="pgt">0%</b><i><u id="pgb"></u></i></button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<nav>
+  <button data-v="cards"><b>Cartes</b>فلش‌کارت</button>
+  <button data-v="lex"><b>Lexique</b>واژگان</button>
+  <button data-v="quiz"><b>Quiz</b>کوییز</button>
+  <button data-v="gram"><b>Grammaire</b>گرامر</button>
+  <button data-v="exam"><b>Examens</b>آزمون</button>
+  <button data-v="read"><b>Lire</b>متن‌ها</button>
+</nav>
+
+<script>
+const W = [
+['la chemise','پیراهن (یقه‌دار)','Vêtements'],['le pantalon','شلوار','Vêtements'],['la jupe','دامن','Vêtements'],['la robe','پیراهن زنانه / لباس','Vêtements'],['le manteau','پالتو','Vêtements'],['le pull','پلیور','Vêtements'],['la veste','کت / ژاکت','Vêtements'],['le costume','کت‌وشلوار','Vêtements'],['l’imperméable','بارانی','Vêtements'],['le short','شلوارک','Vêtements'],
+['la ceinture','کمربند','Accessoires'],['le chapeau','کلاه','Accessoires'],['les chaussures','کفش‌ها','Accessoires'],['les baskets','کتانی‌ها','Accessoires'],['les bottes','چکمه‌ها','Accessoires'],['la cravate','کراوات','Accessoires'],['le parapluie','چتر','Accessoires'],['l’écharpe','شال‌گردن','Accessoires'],['les gants','دستکش','Accessoires'],['le sac à main','کیف دستی','Accessoires'],
+['blanc','سفید','Couleurs'],['noir','مشکی','Couleurs'],['bleu','آبی','Couleurs'],['vert','سبز','Couleurs'],['gris','خاکستری','Couleurs'],['rouge','قرمز','Couleurs'],['jaune','زرد','Couleurs'],['rose','صورتی','Couleurs'],['marron','قهوه‌ای','Couleurs'],
+['la valise','چمدان','Objets'],['le portefeuille','کیف پول جیبی','Objets'],['le porte-clés','جاسوئیچی','Objets'],['le cadre photo','قاب عکس','Objets'],['la tablette','تبلت','Objets'],['les écouteurs','هدفون','Objets'],['l’enceinte Bluetooth','اسپیکر بلوتوثی','Objets'],['la montre connectée','ساعت هوشمند','Objets'],['la batterie externe','پاوربانک','Objets'],['le sac à dos','کوله‌پشتی','Objets'],
+['se réveiller','بیدار شدن','Journée'],['se lever','از رختخواب بلند شدن','Journée'],['se doucher','دوش گرفتن','Journée'],['se brosser les dents','مسواک زدن','Journée'],['s’habiller','لباس پوشیدن','Journée'],['se coucher','به رختخواب رفتن','Journée'],['le petit déjeuner','صبحانه','Journée'],['faire la vaisselle','ظرف شستن','Journée'],['faire les courses','خرید خواربار','Journée'],['faire la cuisine','آشپزی کردن','Journée'],
+['grand','قدبلند / بزرگ','Description'],['petit','کوتاه / کوچک','Description'],['mince','لاغر','Description'],['gros','چاق','Description'],['chauve','طاس','Description'],['la barbe','ریش','Description'],['la moustache','سبیل','Description'],['drôle','بامزه','Description'],['timide','خجالتی','Description'],['sérieux','جدی','Description'],['bavard','پرحرف','Description'],['courageux','شجاع','Description'],['généreux','سخاوتمند','Description'],['léger','سبک','Description'],['lourd','سنگین','Description']
+];
+const MORE = {
+'Vêtements': 'le jean=شلوار جین|le gilet=جلیقه / ژیلت|le tee-shirt=تی‌شرت|le vêtement=لباس|la tenue=لباس / ست لباس|d’occasion=دست‌دوم|le vide-dressing=بازارچهٔ لباس دست‌دوم|la mode=مد',
+'Accessoires': 'le bijou=جواهر|les lunettes de soleil=عینک آفتابی',
+'Couleurs': 'orange=نارنجی',
+'Matières': 'en coton=نخی|en jean=جین|en cuir=چرمی|en laine=پشمی|en soie=ابریشمی',
+'Objets': 'le porte-monnaie=کیف پول خرد|le sac de sport=کیف ورزشی|la coque de téléphone=قاب گوشی|l’étui pour tablette=کیف / کاور تبلت|l’ordinateur portable=لپ‌تاپ|le téléphone portable=گوشی همراه|l’objet=شیء|le cadeau=هدیه|carré=مربعی|rond=گرد|rectangulaire=مستطیلی',
+'Météo': 'le degré=درجه|la neige=برف|le nuage=ابر|l’orage=طوفان / رعدوبرق|la pluie=باران|le soleil=آفتاب|le vent=باد|Il pleut=باران می‌بارد|Il neige=برف می‌بارد|Il fait beau=هوا خوب است|Il fait chaud=هوا گرم است|Il fait froid=هوا سرد است|Il fait mauvais=هوا بد است|Il y a du soleil=آفتابی است|Il y a des nuages=ابری است',
+'Calendrier': 'l’hiver=زمستان|le printemps=بهار|l’été=تابستان|l’automne=پاییز|janvier=ژانویه|février=فوریه|mars=مارس|avril=آوریل|mai=مه|juin=ژوئن|juillet=ژوئیه|août=اوت|septembre=سپتامبر|octobre=اکتبر|novembre=نوامبر|décembre=دسامبر|lundi=دوشنبه|mardi=سه‌شنبه|mercredi=چهارشنبه|jeudi=پنجشنبه|vendredi=جمعه|samedi=شنبه|dimanche=یکشنبه',
+'Heure': 'le matin=صبح|l’après-midi=بعدازظهر|le soir=عصر / شب|la nuit=شب (موقع خواب)|midi=ظهر|minuit=نیمه‌شب|l’heure=ساعت / زمان|le déjeuner=ناهار|le dîner=شام|tôt=زود|tard=دیر|et quart=و ربع|et demie=و نیم|moins le quart=ربع به',
+'Journée': 'se coiffer=مو را شانه کردن|se raser=اصلاح کردن|se maquiller=آرایش کردن|se préparer=آماده شدن|s’occuper des enfants=رسیدگی به بچه‌ها|prendre son petit déjeuner=صبحانه خوردن|faire du bricolage=کارهای دستی و تعمیرات|faire du jardinage=باغبانی|faire une lessive=لباس شستن|faire le ménage=نظافت خانه|faire à manger=غذا درست کردن',
+'Loisirs': 'aller à un cours de dessin=رفتن به کلاس نقاشی|écouter de la musique=گوش دادن به موسیقی|écouter la radio=گوش دادن به رادیو|faire du jogging=دویدن (جاگینگ)|faire du sport=ورزش کردن|jouer à un jeu vidéo=بازی ویدئویی کردن|lire=خواندن (کتاب)|se promener=پیاده‌روی / گردش کردن|regarder la télévision=تماشای تلویزیون|surfer sur Internet=گشت‌وگذار در اینترنت|voir des amis=دوستان را دیدن|faire la fête=مهمانی گرفتن|aller à un concert=رفتن به کنسرت|aller au cinéma=رفتن به سینما|aller au musée=رفتن به موزه|aller au théâtre=رفتن به تئاتر|voir une exposition=دیدن یک نمایشگاه|la bande dessinée=کمیک / داستان مصور|la comédie=کمدی|le film policier=فیلم پلیسی|la place=بلیت / صندلی',
+'Description': 'les yeux=چشم‌ها|les cheveux=مو|le nez=بینی|courts=کوتاه (مو)|longs=بلند (مو)|frisés=فر|raides=صاف|blond=بلوند|brun=قهوه‌ای تیره|roux=قرمز مسی|châtain=خرمایی|calme=آرام|dynamique=پرانرژی|gentil=مهربان|méchant=بدجنس|intelligent=باهوش|sociable=اجتماعی|stressé=مضطرب|sympathique=خوش‌برخورد|content=خوشحال|agréable=دلپذیر',
+'Mots utiles': 'cher=گران|bon marché=ارزان|facile=آسان|difficile=سخت|utile=مفید|pratique=کاربردی|moderne=مدرن|original=خاص|unique=منحصربه‌فرد|une annonce=آگهی|une série=سریال|une émission=برنامه (رادیو/تلویزیون)|une chaîne de télévision=شبکهٔ تلویزیونی|le journaliste=خبرنگار|le cameraman=فیلمبردار|l’acteur=بازیگر|le médecin=پزشک|le serveur=گارسون|l’étudiant=دانشجو'
+};
+for (const t in MORE) MORE[t].split('|').forEach(s => { const i = s.indexOf('='); W.push([s.slice(0, i), s.slice(i + 1), t]); });
+const TOPICS = [...new Set(W.map(w => w[2]))];
+const KEY = 'fr-a1-boxes';
+let boxes = {};
+try { boxes = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { boxes = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(boxes)); } catch (e) {} };
+const bx = w => boxes[w[0]] ?? 0;
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+const FACTS = [
+  { tag: 'نکته گرامری · رنگ‌ها', title: 'رنگ‌هایی که هرگز جمع بسته نمی‌شوند!', body: 'در زبان فرانسه تقریباً همه صفت‌ها برای جمع یا مؤنث تغییر می‌کنند، اما دو رنگ <b>marron</b> (قهوه‌ای) و <b>orange</b> (نارنجی) چون از نام میوه‌ها گرفته شده‌اند، همیشه ثابت می‌مانند!', ex: 'Des chaussures marron' },
+  { tag: 'فرهنگ و خرید · Vêtements', title: 'تفاوت Taille و Pointure چیست؟', body: 'برای پرسیدن سایز لباس در فرانسه از کلمه <b>taille</b> استفاده می‌کنند، اما برای پرسیدن شماره کفش حتماً باید از کلمه <b>pointure</b> استفاده کرد!', ex: 'Tu chausses du combien ?' },
+  { tag: 'نکته گرامری · منفی‌سازی', title: 'تغییر حرف تعریف بعد از جمله منفی', body: 'وقتی جمله‌ای منفی می‌شود، حروف تعریف نامشخص (un, une, des) همگی به <b>de</b> تبدیل می‌شوند (مگر اینکه فعل جمله être باشد).', ex: 'Il ne vend pas de cravate.' },
+  { tag: 'فرهنگ پاریسی · Le vide-dressing', title: 'بازارچه لباس دست‌دوم فرانسوی', body: 'فرانسوی‌ها به فروش لباس‌های دست‌دوم و تمیز در خانه یا اپلیکیشن‌هایی مثل Vinted اصطلاحاً <b>vide-dressing</b> (خالی کردن کمد لباس) می‌گویند.', ex: 'J’organise un vide-dressing !' },
+  { tag: 'نکته گرامری · فصل‌ها', title: 'بهار تنها فصل استثنایی است!', body: 'برای گفتن «در تابستان، پاییز یا زمستان» از حرف اضافه <b>en</b> استفاده می‌کنیم (en été, en hiver)، اما تنها برای بهار می‌گوییم <b>au printemps</b>.', ex: 'Au printemps, il pleut.' },
+  { tag: 'تلفظ فرانسوی · Prononciation', title: 'قانون جادویی C, R, F, L', body: 'در زبان فرانسه بیشتر حروف بی‌صدا در انتهای کلمات خوانده نمی‌شوند (مثل petit یا vend)، اما حروف کلمه <b>CaReFuL</b> (c, r, f, l) معمولاً تلفظ می‌شوند!', ex: 'Un sac · Un pull · Le soir' },
+  { tag: 'ساعت‌خوانی · L’heure', title: 'چرا ۱۲:۳۰ مذکر است؟', body: 'کلمه heure مؤنث است پس می‌گوییم neuf heures et demi<b>e</b>، اما چون کلمات <b>midi</b> (ظهر) و <b>minuit</b> (نیمه‌شب) مذکر هستند، نیمِ آن‌ها بدون e نوشته می‌شود!', ex: 'Il est midi et demi.' },
+  { tag: 'نکته گرامری · سن و سال', title: 'در فرانسه سن را «داریم»!', body: 'برخلاف فارسی و انگلیسی که می‌گوییم «من ۲۰ ساله هستم»، در فرانسه برای گفتن سن از فعل <b>avoir</b> (داشتن) استفاده می‌کنند.', ex: 'Valentin va avoir 30 ans.' },
+  { tag: 'جایگاه صفت · La place', title: 'صفت‌های کوچکی که جلو می‌پرند!', body: 'در فرانسه صفت‌ها و رنگ‌ها بعد از اسم می‌آیند، اما صفت‌های پرکاربرد و کوتاه مثل <b>petit, grand, beau, bon, joli</b> همیشه قبل از اسم قرار می‌گیرند.', ex: 'Une jolie robe bleue' },
+  { tag: 'زمان‌ها · Passé récent', title: 'گذشتهٔ همین الان!', body: 'برای کاری که همین چند لحظه پیش تمام شده، از ساختار <b>venir de + مصدر</b> استفاده می‌کنند که معادل «همین الان...» در فارسی است.', ex: 'Je viens de finir mon livre.' }
+];
+
+function showFact() {
+  const f = FACTS[Math.random() * FACTS.length | 0];
+  const m = document.createElement('div');
+  m.className = 'modal-back';
+  m.innerHTML = `<div class="modal-card">
+    <div class="modal-pill">💡 Le saviez-vous ? · ${f.tag}</div>
+    <h2 class="modal-title">${f.title}</h2>
+    <p class="modal-body">${f.body}</p>
+    <div class="modal-ex"><span class="fr">${esc(f.ex)}</span></div>
+    <div class="row" style="margin:0"><button class="btn pri" id="fOk">متوجه شدم! (Super)</button></div>
+  </div>`;
+  document.body.appendChild(m);
+  const close = () => m.remove();
+  $('#fOk').onclick = close;
+  m.onclick = e => { if (e.target === m) close(); };
+}
+$('#factBtn').onclick = () => showFact();
+
+const TKEY = 'fr-a1-theme';
+function applyTheme(t) {
+  if (t) document.documentElement.setAttribute('data-theme', t);
+  else document.documentElement.removeAttribute('data-theme');
+  $('#themeBtn').textContent = t === 'dark' ? '☀️' : t === 'light' ? '🌙' : '🌓';
+}
+applyTheme(localStorage.getItem(TKEY) || '');
+$('#themeBtn').onclick = () => {
+  const curT = localStorage.getItem(TKEY) || '';
+  const next = curT === '' ? 'dark' : curT === 'dark' ? 'light' : '';
+  if (next) localStorage.setItem(TKEY, next); else localStorage.removeItem(TKEY);
+  applyTheme(next);
+};
+
+let view = 'cards', topic = 'all', cur = null, last = null, shown = false;
+let quiz = null;
+
+function setView(v) {
+  document.body.classList.remove('home-active');
+  view = v;
+  document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-current', b.dataset.v === v));
+  if (v === 'cards') nextCard();
+  if (v === 'lex') renderLex();
+  if (v === 'quiz') startQuiz();
+  if (v === 'gram') (gview === 'les' ? renderLessons() : startGram());
+  if (v === 'exam') renderExams();
+  if (v === 'read') renderRead();
+  updateProg();
+  if (v === 'stats') renderStats();
+}
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => setView(b.dataset.v));
+
+const ISLANDS = [
+  {id:'cards',icon:'🃏',name:'فلش‌کارت‌ها',sub:'Cartes',fact:{tag:'واژگان · Articles',title:'چرا حفظ کردن le و la مهم است؟',body:'اسم‌های فرانسوی جنس دستوری دارند. بهتر است هر واژه را همراه با حرف تعریفش یاد بگیری؛ مثلاً <b>la chemise</b> و <b>le pantalon</b>.',ex:'La chemise · Le pantalon'}},
+  {id:'lex',icon:'📚',name:'واژگان',sub:'Lexique',fact:{tag:'واژگان · Couleurs',title:'رنگ‌ها معمولاً بعد از اسم می‌آیند',body:'در ترکیب‌های سادهٔ این جزوه، رنگ بعد از اسم قرار می‌گیرد و معمولاً با جنس و شمار اسم هماهنگ می‌شود؛ مثل <b>une jupe bleue</b>.',ex:'Une jupe bleue'}},
+  {id:'gram',icon:'✍️',name:'گرامر',sub:'Grammaire',fact:{tag:'گرامر · Âge',title:'در فرانسوی سن را «داریم»!',body:'برای گفتن سن از فعل <b>avoir</b> استفاده می‌کنیم، نه être. مثلاً برای «من ۲۰ سال دارم» می‌گوییم:',ex:'J’ai 20 ans.'}},
+  {id:'quiz',icon:'🎯',name:'تمرین و کوییز',sub:'Quiz',fact:{tag:'یادگیری · Révision',title:'بازیابی فعال، نه فقط دوباره‌خوانی',body:'در کوییز قبل از دیدن جواب، سعی می‌کنی معنی واژه را از حافظه بیرون بکشی. همین تلاش برای یادآوری، بخشی از فرایند یادگیری است.',ex:'Je me souviens !'}},
+  {id:'exam',icon:'🏆',name:'آزمون‌ها',sub:'Examens',fact:{tag:'آزمون · Production',title:'فقط شناختن کافی نیست',body:'در بخش آزمون، علاوه بر تشخیص جواب درست، باید بتوانی از واژه‌ها و ساختارهای آموخته‌شده در جمله و نوشتار هم استفاده کنی.',ex:'Je peux écrire en français.'}},
+  {id:'read',icon:'📖',name:'متن‌خوانی',sub:'Lire',fact:{tag:'خواندن · Compréhension',title:'از متن، واژه را در موقعیت یاد بگیر',body:'در متن‌های این جزوه واژه‌ها را در جمله و موقعیت واقعی می‌بینی؛ مثلاً متن Vinted دربارهٔ خرید و فروش لباس‌های دست‌دوم است.',ex:'des vêtements d’occasion'}},
+];
+function renderHome(){
+  document.body.classList.add('home-active');
+  document.querySelectorAll('nav button').forEach(b=>b.removeAttribute('aria-current'));
+  app.innerHTML=`<section class="home-world"><div class="home-head"><span class="home-kicker">BIENVENUE · FRANÇAIS A1</span><h1>جزیره‌های یادگیری</h1><p>برای کشف هر بخش، روی جزیره‌اش بزن.</p></div><div class="island-grid">${ISLANDS.map(x=>`<button class="island" data-island="${x.id}"><span class="island-land">${x.icon}</span><span class="island-name">${x.name}</span><span class="island-sub fr">${x.sub}</span></button>`).join('')}</div><button class="home-start" id="homeStart">🚀 شروع یادگیری</button><p class="home-note">Un petit voyage en français · یک سفر کوچک به دنیای فرانسوی</p></section>`;
+  app.querySelectorAll('[data-island]').forEach(b=>b.onclick=()=>showIslandFact(b.dataset.island));
+  $('#homeStart').onclick=()=>showIslandFact('cards');
+}
+function showIslandFact(id){
+  const item=ISLANDS.find(x=>x.id===id); if(!item)return;
+  const f=item.fact, m=document.createElement('div');m.className='modal-back';
+  m.innerHTML=`<div class="modal-card"><div class="modal-pill">💡 Le saviez-vous ? · ${f.tag}</div><h2 class="modal-title">${f.title}</h2><p class="modal-body">${f.body}</p><div class="modal-ex"><span class="fr">${esc(f.ex)}</span></div><div class="row" style="margin:0"><button class="btn pri" id="enterIsland">ورود به ${item.name}</button><button class="ghost" id="laterIsland">بعداً</button></div></div>`;
+  document.body.appendChild(m);$('#enterIsland').onclick=()=>{m.remove();setView(id)};$('#laterIsland').onclick=()=>m.remove();m.onclick=e=>{if(e.target===m)m.remove()};
+}
+$('#homeBtn').onclick=renderHome;
+
+function pool() { return W.filter(w => topic === 'all' || w[2] === topic); }
+function nextCard() {
+  const p = pool().filter(w => w !== last);
+  const min = Math.min(...p.map(bx));
+  const c = p.filter(w => bx(w) === min);
+  cur = c[Math.random() * c.length | 0]; shown = false; renderCard();
+}
+function renderCard() {
+  const p = pool(), known = p.filter(w => bx(w) >= 3).length;
+  app.innerHTML = `<h1>Cartes <small>${known} / ${p.length} آموخته</small></h1>
+  <select id="t" aria-label="Thème"><option value="all">همهٔ موضوع‌ها (Tous · ${W.length} واژه)</option>${TOPICS.map(t => `<option ${t === topic ? 'selected' : ''}>${t}</option>`).join('')}</select>
+  <div class="stage" id="st"><span class="tag">${cur[2]}</span><span class="box">جعبه ${bx(cur) + 1} / 5</span>
+    <p class="word fr">${esc(cur[0])}</p>
+    ${shown ? `<p class="trans fa">${esc(cur[1])}</p>` : `<p class="hint">برای دیدن معنی ضربه بزنید</p>`}
+  </div>
+  <div class="row"><button class="btn no" id="n" ${shown ? '' : 'disabled'}>Pas encore (بلد نیستم)</button><button class="btn ok" id="y" ${shown ? '' : 'disabled'}>Je sais (بلدم)</button></div>`;
+  $('#t').onchange = e => { topic = e.target.value; last = null; nextCard(); };
+  $('#st').onclick = () => { shown = true; renderCard(); };
+  $('#y').onclick = () => rate(true); $('#n').onclick = () => rate(false);
+}
+function rate(ok) { boxes[cur[0]] = ok ? Math.min(4, bx(cur) + 1) : 0; save(); updateProg(); last = cur; nextCard(); }
+
+let lexQ = '', lexT = 'all';
+function renderLex() {
+  const list = W.filter(w => (lexT === 'all' || w[2] === lexT) && (!lexQ || w[0].toLowerCase().includes(lexQ.toLowerCase()) || w[1].includes(lexQ)));
+  app.innerHTML = `<h1>Lexique <small>${list.length} واژه</small></h1>
+  <input class="search" id="lq" placeholder="جستجوی کلمه به فارسی یا فرانسوی..." value="${esc(lexQ)}">
+  <select id="lt"><option value="all">همهٔ دسته‌بندی‌ها (${W.length})</option>${TOPICS.map(t => `<option ${t === lexT ? 'selected' : ''}>${t}</option>`).join('')}</select>
+  <div id="lexList">${list.map(w => `<div class="lex-item">
+    <div><div class="lex-fr fr">${esc(w[0])} <span class="lex-badge">${w[2]}</span></div><div class="lex-fa fa">${esc(w[1])}</div></div>
+  </div>`).join('') || '<p class="hint" style="text-align:center">موردی پیدا نشد!</p>'}</div>`;
+  $('#lq').oninput = e => { lexQ = e.target.value; renderLex(); $('#lq').focus(); $('#lq').setSelectionRange(lexQ.length, lexQ.length); };
+  $('#lt').onchange = e => { lexT = e.target.value; renderLex(); };
+}
+
+function startQuiz() {
+  quiz = { q: shuffle(W).slice(0, 10), i: 0, s: 0, pick: null };
+  renderQuiz();
+}
+function renderQuiz() {
+  if (quiz.i >= quiz.q.length) {
+    const pct = quiz.s * 10;
+    app.innerHTML = `<h1>Quiz <small>پایان</small></h1><p class="score fr">${quiz.s} / ${quiz.q.length}</p>
+    <p style="text-align:center;color:var(--mute)">${pct >= 80 ? 'عالی! Très bien !' : pct >= 50 ? 'خوب است؛ کلمه‌های اشتباه را در فلش‌کارت مرور کنید.' : 'ادامه بدهید؛ با فلش‌کارت‌ها دوباره امتحان کنید.'}</p>
+    <div class="row"><button class="btn pri" id="again">Recommencer</button></div>`;
+    $('#again').onclick = startQuiz; return;
+  }
+  const w = quiz.q[quiz.i];
+  if (!quiz.opts) quiz.opts = shuffle([w, ...shuffle(W.filter(x => x !== w && x[1] !== w[1])).slice(0, 3)]);
+  const done = quiz.pick !== null;
+  app.innerHTML = `<h1>Quiz <small>${quiz.i + 1} / ${quiz.q.length}</small></h1>
+  <div class="bar"><i style="width:${quiz.i * 10}%"></i></div>
+  <div class="stage quiz-word-stage" style="cursor:default"><p class="word fr">${esc(w[0])}</p></div>
+  <div class="opts">${quiz.opts.map((o, k) => `<button class="opt fa ${done ? (o === w ? 'ok' : k === quiz.pick ? 'no' : '') : ''}" data-k="${k}" ${done ? 'disabled' : ''}>${esc(o[1])}</button>`).join('')}</div>
+  ${done ? `<div class="row"><button class="btn pri" id="nx">${quiz.i === 9 ? 'Résultat' : 'Suivant'}</button></div>` : ''}`;
+  document.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    quiz.pick = +b.dataset.k; const ok = quiz.opts[quiz.pick] === w;
+    if (ok) { quiz.s++; boxes[w[0]] = Math.min(4, bx(w) + 1); } else boxes[w[0]] = 0; save(); updateProg();
+    renderQuiz();
+  });
+  if (done) $('#nx').onclick = () => { quiz.i++; quiz.pick = null; quiz.opts = null; renderQuiz(); };
+}
+
+let armed = false;
+function renderStats() {
+  app.innerHTML = `<h1>Progrès <small>${pct().toFixed(1)}%</small></h1>
+  <div class="bar"><i style="width:${pct()}%;background:#2FB574"></i></div>
+  <p class="hint">واژگان ${(parts().v * 100).toFixed(0)}٪ · گرامر ${(parts().g * 100).toFixed(0)}٪ · آزمون ${(parts().e * 100).toFixed(0)}٪ — با هر پاسخ درست بالا می‌رود</p>
+  ${TOPICS.map(t => { const p = W.filter(w => w[2] === t), k = p.filter(w => bx(w) >= 3).length;
+    return `<div class="pl"><span>${t}</span><span>${k} / ${p.length}</span></div><div class="bar"><i style="width:${k / p.length * 100}%"></i></div>`; }).join('')}
+  <p style="color:var(--mute);font-size:13px">کلمه‌ای «آموخته» حساب می‌شود که در جعبهٔ ۴ یا ۵ باشد. برای انتقال پیشرفت به دستگاه دیگر از دکمه‌های زیر استفاده کنید:</p>
+  <div class="row">
+    <button class="ghost" style="flex:1" id="expBtn">📤 خروجی پیشرفت</button>
+    <button class="ghost" style="flex:1" id="impBtn">📥 بازیابی پیشرفت</button>
+  </div>
+  <button class="ghost" style="width:100%;margin-top:10px;color:var(--no)" id="rs">${armed ? 'مطمئنید؟ دوباره بزنید تا صفر شود' : 'پاک کردن کل پیشرفت'}</button>`;
+
+  $('#expBtn').onclick = () => {
+    const data = JSON.stringify({ boxes, gdone: [...gdone], exams: bestEx() });
+    navigator.clipboard?.writeText(data).then(() => note('کد پشتیبان در کلیپ‌بورد کپی شد! آن را در جای امنی ذخیره کنید.')).catch(() => prompt('این کد را کپی و ذخیره کنید:', data));
+  };
+  $('#impBtn').onclick = () => {
+    const raw = prompt('کد پشتیبان قبلی را اینجا وارد (Paste) کنید:');
+    if (!raw) return;
+    try {
+      const d = JSON.parse(raw);
+      if (d.boxes) { boxes = d.boxes; save(); }
+      if (d.gdone) { gdone = new Set(d.gdone); saveG(); }
+      if (d.exams) { localStorage.setItem(EKEY, JSON.stringify(d.exams)); }
+      updateProg(); renderStats(); note('پیشرفت با موفقیت بازیابی شد!');
+    } catch (e) { note('کد وارد شده نامعتبر است.'); }
+  };
+  $('#rs').onclick = () => { if (!armed) { armed = true; renderStats(); return; } armed = false; boxes = {}; save(); gdone.clear(); saveG(); try { localStorage.removeItem(EKEY); } catch (x) {} updateProg(); renderStats(); };
+}
+
+const MC = [
+['Accord','une robe ___ (court)',['courte','court','courts','courtes'],0,'robe مؤنث مفرد است؛ صفت e می‌گیرد.'],
+['Accord','des chemises ___ (bleu)',['bleu','bleue','bleus','bleues'],3,'chemises مؤنث جمع است: e + s.'],
+['Accord','une ceinture ___ (rouge)',['rouge','rouges','rougee','rougue'],0,'صفتی که از قبل به e ختم می‌شود در مؤنث مفرد تغییر نمی‌کند.'],
+['Accord','des chaussures ___ (marron)',['marron','marrons','marronnes','marrones'],0,'marron رنگ ثابت است و هرگز تغییر نمی‌کند.'],
+['Accord','une jupe ___ (long)',['long','longe','longue','longues'],2,'long → longue (g به gue تبدیل می‌شود).'],
+['Accord','des gants ___ (gris)',['gris','grise','grises','grisent'],0,'gants مذکر جمع است؛ gris از قبل به s ختم می‌شود و تغییر نمی‌کند.'],
+['Démonstratif','___ étui est joli.',['Ce','Cet','Cette','Ces'],1,'étui مذکر مفرد با حرف صدادار است → cet.'],
+['Démonstratif','___ valise est lourde.',['Ce','Cet','Cette','Ces'],2,'valise مؤنث است → cette.'],
+['Démonstratif','___ baskets sont blanches.',['Ce','Cet','Cette','Ces'],3,'baskets جمع است → ces.'],
+['Démonstratif','___ pantalon est long.',['Ce','Cet','Cette','Ces'],0,'pantalon مذکر مفرد با حرف بی‌صدا → ce.'],
+['Futur proche','Demain, je ___ acheter un pull.',['vais','vas','va','vont'],0,'je + vais؛ بعدش مصدر.'],
+['Futur proche','Nous ___ faire une robe.',['allons','allez','vont','vais'],0,'nous allons + مصدر.'],
+['Futur proche','Elles ___ vendre leurs vêtements.',['va','vont','vas','allons'],1,'elles → vont.'],
+['Futur proche','Tu ___ tricoter un pull.',['vais','va','vas','vont'],2,'tu vas + مصدر.'],
+['Passé récent','Il ___ finir son travail.',['vient de','va','vient','venons de'],0,'گذشتهٔ نزدیک: venir (حال) + de + مصدر.'],
+['Passé récent','Nous ___ arriver au cinéma.',['venons de','venons d’','allons','venons'],1,'arriver با حرف صدادار شروع می‌شود → d’.'],
+['Passé récent','Elles ___ partir.',['viennent de','vient de','vont','viennent d’'],0,'elles → viennent؛ partir با حرف بی‌صدا → de.'],
+['Pronominal','Je ___ lève à 7 h.',['me','te','se','m’'],0,'je → me (lève با حرف بی‌صدا).'],
+['Pronominal','Elle ___ habille vite.',['se','s’','me','t’'],1,'habille با h صامت شروع می‌شود → s’.'],
+['Pronominal','Nous ___ couchons tard.',['se','vous','nous','me'],2,'nous → nous.'],
+['Pronominal','Ils ne ___ couchent pas tôt.',['se','s’','ne','me'],0,'ne + ضمیر + فعل + pas.'],
+['Fréquence','Je ___ vais jamais au théâtre.',['ne','n’','pas','non'],0,'«هرگز» = ne … jamais.'],
+['Fréquence','Nous faisons du jogging ___ les mardis.',['tous','le','toutes','chaque'],0,'tous les + روز (جمع) = هر سه‌شنبه.'],
+['Fréquence','Il regarde ___ la télévision (presque jamais).',['souvent','rarement','toujours','parfois'],1,'rarement = به‌ندرت.'],
+['Verbes','Il ___ un costume. (mettre)',['met','mets','mette','mettent'],0,'il met بدون s.'],
+['Verbes','Vous ___ à quelle heure ? (partir)',['partez','partent','partons','part'],0,'vous → partez.'],
+['Verbes','Ils ___ ce soir. (sortir)',['sort','sors','sortent','sortez'],2,'ils → sortent.'],
+['Verbes','Tu ___ venir ? (pouvoir)',['peut','peux','pouvons','peuvent'],1,'tu → peux (با x).'],
+['Place','Il a ___. (petit, sac)',['un petit sac','un sac petit','petit un sac','sac un petit'],0,'petit قبل از اسم می‌آید.'],
+['Place','Elle porte ___. (jupe, bleu)',['une bleue jupe','une jupe bleue','bleue une jupe','une jupe bleu'],1,'رنگ بعد از اسم می‌آید و مؤنث می‌شود.']
+];
+const OR = [
+['ما هر سه‌شنبه می‌دویم.','Nous faisons du jogging tous les mardis'],
+['او به‌ندرت به تئاتر می‌رود.','Elle va rarement au théâtre'],
+['من همین الان کتابم را تمام کردم.','Je viens de finir mon livre'],
+['او یک کیف مشکی می‌خرد.','Il achète un sac noir'],
+['من هرگز زود نمی‌خوابم.','Je ne me couche jamais tôt'],
+['ما قرار است یک دامن بدوزیم.','Nous allons faire une jupe']
+];
+
+MC.push(
+['Article','Elle porte ___ jupe noire.',['un','une','des','le'],1,'jupe مؤنث مفرد → une.'],
+['Article','J’achète ___ chaussures.',['un','une','des','du'],2,'chaussures جمع → des.'],
+['Article','Il met ___ costume.',['un','une','des','la'],0,'costume مذکر مفرد → un.'],
+['Article','___ écharpe est longue. (مشخص)',['Le','La','L’','Les'],2,'قبل از حرف صدادار، la → l’.'],
+['Article','___ pull est en laine. (مشخص)',['Le','La','Les','Une'],0,'pull مذکر مفرد → le.'],
+['Négation','Ce ___ pas cher.',['n’est','est','ne est','n’es'],0,'ne قبل از حرف صدادار → n’: ce n’est pas.'],
+['Négation','Il ne vend pas ___ cravate.',['une','de','des','la'],1,'بعد از منفی، un/une/des → de.'],
+['Négation','Nous ___ aimons pas le shopping.',['n’','ne','non','pas'],0,'aimons با حرف صدادار شروع می‌شود → n’.'],
+['Négation','Il n’y a ___ soleil aujourd’hui.',['pas de','pas du','pas des','pas'],0,'il n’y a pas de + اسم.'],
+['Être/Avoir','Nous ___ élégants.',['sommes','êtes','sont','suis'],0,'nous sommes.'],
+['Être/Avoir','Vous ___ 30 ans ?',['avez','êtes','avons','ont'],0,'سن با avoir گفته می‌شود.'],
+['Être/Avoir','Elles ___ bavardes.',['est','sont','ont','êtes'],1,'elles sont (être).'],
+['Être/Avoir','Tu ___ une valise ?',['a','as','es','ai'],1,'tu as (avoir).'],
+['Verbes','Je ___ une veste en cuir. (porter)',['porte','portes','portons','portent'],0,'je porte.'],
+['Verbes','Nous ___ des baskets. (acheter)',['achètons','achetons','achetes','achètent'],1,'nous achetons، بدون è.'],
+['Verbes','Vous ___ du sport ? (faire)',['faisez','faites','faisent','fait'],1,'vous faites (بی‌قاعده).'],
+['Verbes','Elle ___ au cinéma. (aller)',['vais','va','vont','allons'],1,'elle va.'],
+['Verbes','Ils ___ leur travail à 18 h. (finir)',['finit','finisent','finissent','finissons'],2,'ils finissent (-iss- در جمع).'],
+['Verbes','Je ___ mes vieux vêtements. (vendre)',['vend','vends','vendes','vendons'],1,'je vends.'],
+['Verbes','Nous ___ nos baskets. (mettre)',['mettons','metons','mettes','mettent'],0,'nous mettons، دو t.'],
+['Verbes','Elles ___ de Paris. (venir)',['viennent','venent','vient','venons'],0,'elles viennent، دو n.'],
+['Verbes','Ils ___ un cadeau. (vouloir)',['veut','veulent','voulent','voulons'],1,'ils veulent.'],
+['Verbes','Elle ___ beaucoup le dimanche. (dormir)',['dors','dorme','dort','dorment'],2,'elle dort بدون m.'],
+['Préposition','Je vais ___ musée.',['à','au','à la','aux'],1,'à + le = au.'],
+['Préposition','Elle va ___ maison.',['au','à la','à l’','aux'],1,'maison مؤنث → à la.'],
+['Préposition','Il fait ___ jogging.',['du','de la','des','le'],0,'faire du + مذکر.'],
+['Préposition','Elle fait ___ cuisine.',['du','de la','de l’','des'],1,'faire de la + مؤنث.'],
+['Préposition','Un tee-shirt ___ coton.',['de','en','à','du'],1,'جنس پارچه با en.'],
+['Préposition','___ printemps, il pleut.',['En','Au','À','Dans'],1,'بهار: au printemps (استثنا).'],
+['Heure','9 h 15 = neuf heures ___',['et quart','moins le quart','et demie','pile'],0,'ربع = et quart.'],
+['Heure','9 h 45 = dix heures ___',['et quart','moins le quart','et demie','demie'],1,'ربع به ۱۰ = moins le quart.'],
+['Heure','12 h 30 = midi ___',['et quart','moins le quart','et demi','demi'],2,'midi مذکر است → et demi.'],
+['Heure','À ___ heure vous rentrez ?',['quelle','quel','quand','quelles'],0,'heure مؤنث → quelle.']
+);
+let gview = 'ex', gtopic = 'all';
+const GT = () => `<div class="seg"><button data-g="les" class="${gview === 'les' ? 'on' : ''}">Leçons · درس‌ها</button><button data-g="ex" class="${gview === 'ex' ? 'on' : ''}">Exercices · تمرین</button></div>`;
+const GP = () => `<select id="gtp" aria-label="Thème"><option value="all">همهٔ مبحث‌ها (Tous)</option>${[...new Set(MC.map(m => m[0]))].map(t => `<option ${t === gtopic ? 'selected' : ''}>${t}</option>`).join('')}</select>`;
+app.addEventListener('click', e => { const b = e.target.closest('[data-g]'); if (b) { gview = b.dataset.g; gview === 'les' ? renderLessons() : startGram(); } });
+app.addEventListener('change', e => { if (e.target.id === 'gtp') { gtopic = e.target.value; startGram(); } });
+const LES = [
+['۱. Articles · حروف تعریف','<p>هر اسم مذکر (m.) یا مؤنث (f.) است و حرف تعریف باید با آن بخواند.</p><table class="tb"><tr><th></th><th>m.</th><th>f.</th><th>pl.</th></tr><tr><td>مشخص</td><td>le / l’</td><td>la / l’</td><td>les</td></tr><tr><td>نامشخص</td><td>un</td><td>une</td><td>des</td></tr></table><p>جمع: +s (les sacs). ختم به -eau: +x (chapeaux). نامنظم: un œil → des yeux.</p>'],
+['۲. La négation · منفی','<p><b>ne … pas</b> دور فعل: Il ne vend pas. قبل از حرف صدادار: <b>n’</b> (Ce n’est pas cher).</p><p><b>ne … jamais</b> = هرگز. بعد از منفی un/une/des → <b>de</b>: Je n’ai pas de cravate.</p>'],
+['۳. Être · Avoir','<table class="tb"><tr><th></th><th>être</th><th>avoir</th></tr><tr><td>je</td><td>suis</td><td>ai</td></tr><tr><td>tu</td><td>es</td><td>as</td></tr><tr><td>il/elle/on</td><td>est</td><td>a</td></tr><tr><td>nous</td><td>sommes</td><td>avons</td></tr><tr><td>vous</td><td>êtes</td><td>avez</td></tr><tr><td>ils/elles</td><td>sont</td><td>ont</td></tr></table><p>سن با avoir: Il a 30 ans.</p>'],
+['۴. Verbes en -er · فعل‌های منظم','<p>ریشه + <b>-e, -es, -e, -ons, -ez, -ent</b>: je porte, tu portes, il porte, nous portons, vous portez, ils portent.</p><p>acheter: j’achète، nous achetons. manger: nous mangeons. بعد از aimer / adorer / détester / préférer فعل دوم مصدر است.</p>'],
+['۵. Aller · Faire · Prendre','<table class="tb"><tr><th></th><th>aller</th><th>faire</th><th>prendre</th></tr><tr><td>je</td><td>vais</td><td>fais</td><td>prends</td></tr><tr><td>tu</td><td>vas</td><td>fais</td><td>prends</td></tr><tr><td>il</td><td>va</td><td>fait</td><td>prend</td></tr><tr><td>nous</td><td>allons</td><td>faisons</td><td>prenons</td></tr><tr><td>vous</td><td>allez</td><td>faites</td><td>prenez</td></tr><tr><td>ils</td><td>vont</td><td>font</td><td>prennent</td></tr></table>'],
+['۶. Vendre · Mettre · Venir · Pouvoir · Vouloir','<table class="tb"><tr><th></th><th>vendre</th><th>mettre</th><th>venir</th><th>pouvoir</th><th>vouloir</th></tr><tr><td>je</td><td>vends</td><td>mets</td><td>viens</td><td>peux</td><td>veux</td></tr><tr><td>il</td><td>vend</td><td>met</td><td>vient</td><td>peut</td><td>veut</td></tr><tr><td>nous</td><td>vendons</td><td>mettons</td><td>venons</td><td>pouvons</td><td>voulons</td></tr><tr><td>vous</td><td>vendez</td><td>mettez</td><td>venez</td><td>pouvez</td><td>voulez</td></tr><tr><td>ils</td><td>vendent</td><td>mettent</td><td>viennent</td><td>peuvent</td><td>veulent</td></tr></table><p>سوم‌شخص مفرد vendre / mettre بدون s است. pouvoir / vouloir + مصدر.</p>'],
+['۷. Verbes en -ir · partir, sortir, dormir, finir','<table class="tb"><tr><th></th><th>partir</th><th>dormir</th><th>finir</th></tr><tr><td>je</td><td>pars</td><td>dors</td><td>finis</td></tr><tr><td>il</td><td>part</td><td>dort</td><td>finit</td></tr><tr><td>nous</td><td>partons</td><td>dormons</td><td>finissons</td></tr><tr><td>vous</td><td>partez</td><td>dormez</td><td>finissez</td></tr><tr><td>ils</td><td>partent</td><td>dorment</td><td>finissent</td></tr></table><p>partir / sortir / dormir: در مفرد آخرین حرف ریشه حذف می‌شود. finir: در جمع -iss- می‌گیرد.</p>'],
+['۸. L’accord des adjectifs · هماهنگی صفت','<p>مؤنث: +e (noir → noire). صفت ختم به e تغییر نمی‌کند (rouge). جمع: +s. ختم به s در مذکر جمع ثابت است (gris).</p><p>استثناها: long → longue، bon → bonne، blanc → blanche، beau → belle (جمع beaux)، gros → grosse، sérieux → sérieuse، léger → légère.</p><p>رنگ‌های <b>marron</b> و <b>orange</b> ثابت‌اند.</p>'],
+['۹. La place des adjectifs · جایگاه صفت','<p>معمولاً <b>بعد از اسم</b>: une montre connectée. این صفت‌های کوتاه <b>قبل از اسم</b> می‌آیند: <b>petit, grand, beau, bon, joli</b> (une jolie robe). رنگ‌ها همیشه بعد از اسم: un jean noir.</p>'],
+['۱۰. Les démonstratifs · صفت اشاره','<table class="tb"><tr><th></th><th>sing.</th><th>pl.</th></tr><tr><td>m.</td><td>ce / cet</td><td>ces</td></tr><tr><td>f.</td><td>cette</td><td>ces</td></tr></table><p><b>cet</b> فقط برای مذکر مفرد قبل از حرف صدادار یا h صامت: cet étui، cet homme.</p>'],
+['۱۱. Le futur proche · آینده نزدیک','<p><b>aller (حال) + مصدر</b>: Je vais acheter. Nous allons faire. Elles vont vendre.</p><p>منفی: Je ne vais pas acheter. فعل ضمیری: Je vais me coucher.</p>'],
+['۱۲. Le passé récent · گذشتهٔ نزدیک','<p><b>venir (حال) + de / d’ + مصدر</b>: Il vient de finir. Nous venons d’arriver. (d’ قبل از حرف صدادار)</p><p>«همین الان انجام شد» ≠ آینده نزدیک «به‌زودی انجام می‌شود».</p>'],
+['۱۳. Les verbes pronominaux · فعل‌های ضمیری','<p>je <b>me</b> lève، tu <b>te</b> lèves، il <b>se</b> lève، nous <b>nous</b> levons، vous <b>vous</b> levez، ils <b>se</b> lèvent.</p><p>قبل از صدادار: m’ / t’ / s’ (je m’habille). منفی: Je <b>ne me</b> lève <b>pas</b>. با مصدر: Il aime <b>se</b> promener.</p>'],
+['۱۴. La fréquence · قیدهای تکرار','<p>toujours (همیشه) › souvent › parfois › rarement › <b>ne … jamais</b>. قید بعد از فعل می‌آید: Il regarde rarement la télévision.</p><p><b>le samedi</b> = هر شنبه؛ <b>tous les samedis</b> = هر شنبه؛ <b>samedi</b> = همین شنبه.</p>'],
+['۱۵. Prépositions · حروف اضافه','<p>à + le = <b>au</b>، à + les = <b>aux</b> (au musée). de + le = <b>du</b>. به فعالیت‌ها: faire <b>du</b> sport، faire <b>de la</b> cuisine.</p><p>جنس: <b>en</b> cuir. ماه و فصل: <b>en</b> été، <b>en</b> janvier؛ بهار: <b>au</b> printemps.</p>'],
+['۱۶. L’heure · ساعت','<p>9 h 15 = neuf heures <b>et quart</b>. 9 h 30 = <b>et demie</b>. 9 h 45 = dix heures <b>moins le quart</b>. 12 h = <b>midi</b>، 12 h 30 = midi <b>et demi</b>. 0 h = <b>minuit</b>.</p><p>پرسش: Quelle heure est-il ؟ — À quelle heure ... ؟</p>']
+];
+LES.push(
+['۱۷. Pronoms sujets · ضمایر فاعلی','<p>je (من، قبل از صدادار j’) · tu (تو) · il / elle (او) · on (ما / آدم‌ها، فعل مثل il) · nous (ما) · vous (شما / شما جمع) · ils (آن‌ها، مذکر یا مختلط) · elles (آن‌ها، همه مؤنث).</p>'],
+['۱۸. Les nombres · اعداد','<p>1 un · 2 deux · 3 trois · 4 quatre · 5 cinq · 6 six · 7 sept · 8 huit · 9 neuf · 10 dix · 11 onze · 12 douze · 13 treize · 14 quatorze · 15 quinze · 16 seize · 17 dix-sept · 20 vingt · 21 vingt et un · 22 vingt-deux · 30 trente · 40 quarante · 50 cinquante · 60 soixante · 70 soixante-dix · 80 quatre-vingts · 90 quatre-vingt-dix · 100 cent.</p>'],
+['۱۹. La prononciation · تلفظ','<p>حرف‌های آخر معمولاً خوانده نمی‌شوند (petit، vend)، به‌جز c, r, f, l. ou = «او»، oi = «وا»، ch = «ش»، j / ge = «ژ»، gn = «نی»، ç = «س»، h خوانده نمی‌شود. liaison: les‿amis = «لِزامی». تکیه روی آخرین هجاست.</p>'],
+['۲۰. Les questions · پرسش‌ها','<p>Qu’est-ce que c’est ? (این چیست؟) · Qui est-ce ? (این کیست؟) · Quelle heure est-il ? (ساعت چند است؟) · À quelle heure… ? (چه ساعتی؟) · Ça sert à quoi ? (به چه دردی می‌خورد؟) · Pourquoi… ? — Parce que… (چرا؟ — چون…)</p>']
+);
+function renderLessons() {
+  app.innerHTML = `<h1>Grammaire <small>۲۰ درس</small></h1>${GT()}${LES.map(l => `<details class="ls"><summary>${l[0]}</summary><div class="lb">${l[1]}</div></details>`).join('')}`;
+}
+
+const EXAMS = [
+{ t: 'Examen n° 1 · vêtements, adjectifs, futur proche',
+  txt: 'Salut Clara ! Ce samedi, je vais organiser un vide-dressing chez moi, de 10 h à 17 h. Je vais vendre des robes, des jupes et des vestes en cuir. Il y a aussi une belle montre connectée et une petite enceinte Bluetooth. Les prix ne sont pas chers : de 5 à 30 euros ! Tu vas venir ? Ça te dit ? Bises, Julie',
+  v: ['Il pleut : je prends mon ...... (un objet)|parapluie','Ce pull est en ...... : il est très chaud.|laine','Le contraire de « lourd » : ......|léger','Une montre ...... sert à téléphoner.|connectée','Pour acheter des chaussures, je donne ma ......|pointure','15 h 45 = seize heures moins ......|le quart','Le contraire de « cher » : ...... ou pas cher.|bon marché','Il parle beaucoup : il est ......|bavard'],
+  g: ['une jupe (long) ......|longue','des chaussures (noir) ......|noires','une chemise (blanc) ......|blanche','des ceintures (rouge) ......|rouges','Il a un sac. (petit) → écrivez la phrase :|Il a un petit sac.','Elle porte une jupe. (bleu) → écrivez la phrase :|Elle porte une jupe bleue.','...... pantalon est trop court. (ce / cet / cette / ces)|Ce','J’adore ...... écharpe. (ce / cet / cette / ces)|cette','...... étui est joli. (ce / cet / cette / ces)|Cet','Demain, je (acheter) ...... un costume. [futur proche]|vais acheter','Nous (faire) ...... une robe. [futur proche]|allons faire','Elles (vendre) ...... leurs vêtements. [futur proche]|vont vendre','Il (finir) ...... son travail. [passé récent]|vient de finir','Nous (arriver) ...... au cinéma. [passé récent]|venons d’arriver','Vous (mettre) ...... un chapeau. [présent]|mettez','Ils (vendre) ...... des jeans. [présent]|vendent'],
+  r: ['Qui écrit le message ?|Julie|Clara|Sara','Quel jour est le vide-dressing ?|Samedi|Dimanche|Vendredi','Vrai ou faux ? Julie va vendre des chaussures.|Faux|Vrai','Où est le vide-dressing ?|Chez Julie|Au musée|Au supermarché','Quels objets technologiques Julie vend ?|Une montre connectée et une enceinte Bluetooth|Une tablette et un ordinateur|Des écouteurs et une batterie','Quels sont les prix ?|De 5 à 30 euros|De 50 à 300 euros|Gratuits','Vrai ou faux ? Les vestes sont en coton.|Faux|Vrai','Que demande Julie à Clara ?|Si elle va venir|Si elle a une robe|Si elle vend des vestes'],
+  p: 'Samedi, vous allez à un mariage. Écrivez à un(e) ami(e) : décrivez les vêtements que vous allez acheter (couleur, matière, prix) et demandez des noms de magasins ou de sites. Utilisez le futur proche. (40 mots minimum)',
+  m: 'Salut Inès ! Samedi, je vais aller à un mariage. Je vais acheter une belle robe verte en soie, à environ 60 euros. Tu connais de bons magasins ou de bons sites Internet ? Merci beaucoup ! À très vite, Sara' },
+{ t: 'Examen n° 2 · journée, heure, pronominaux, fréquence',
+  txt: 'Je m’appelle Samir, j’ai 35 ans. Je me lève à 6 h 30 et je prends mon petit déjeuner avec ma femme. Je pars au travail à 7 h 45. Je travaille dans un musée : je suis guide. Le midi, je mange avec mes collègues. Le soir, je rentre à 18 h, je fais la cuisine et nous regardons la télévision. Le week-end, nous allons souvent au cinéma, parfois au théâtre. Je ne me couche jamais après 23 h.',
+  v: ['7 h 45 = huit heures moins ......|le quart','12 h 30 = midi et ......|demi','Pour faire à manger, on fait la ......|cuisine','Pour voir des tableaux, on va au ......|musée','Le soir, je regarde la ......|télévision','Je me brosse les ......|dents','Le contraire de « se coucher » : se ......|lever','En hiver, il fait très ......|froid'],
+  g: ['Je (se lever) ...... à 7 h.|me lève','Tu (s’habiller) ...... vite.|t’habilles','Nous (se doucher) ...... le soir.|nous douchons','Elles (ne pas se coucher) ...... tôt.|ne se couchent pas','Remettez dans l’ordre : tous / jogging / Nous / les / faisons / du / dimanches.|Nous faisons du jogging tous les dimanches.','Réécrivez avec « rarement » : Il regarde la télévision.|Il regarde rarement la télévision.','Remettez dans l’ordre : jamais / Je / ne / vais / au / théâtre.|Je ne vais jamais au théâtre.','Tu (vouloir) ...... aller au cinéma ?|veux','Je ne (pouvoir) ...... pas venir.|peux','Vous (venir) ...... à 20 h ?|venez','Il (dormir) ...... tard le dimanche.|dort','Nous (sortir) ...... ce soir.|sortons','Elles (partir) ...... en week-end.|partent','Je (faire) ...... la vaisselle. [passé récent]|viens de faire','Tu (regarder) ...... un film ce soir. [futur proche]|vas regarder','Nous (finir) ...... notre travail. [passé récent]|venons de finir'],
+  r: ['Quelle est la profession de Samir ?|Guide dans un musée|Cuisinier|Professeur','À quelle heure il se lève ?|À 6 h 30|À 7 h 45|À 8 h 30','Vrai ou faux ? Il part au travail à 8 h 30.|Faux|Vrai','Avec qui il prend son petit déjeuner ?|Avec sa femme|Avec ses collègues|Seul','Que fait-il le soir ?|Il fait la cuisine et regarde la télévision|Il joue au tennis|Il va au théâtre','Où ils vont souvent le week-end ?|Au cinéma|Au concert|Au musée','Vrai ou faux ? Il se couche souvent après minuit.|Faux|Vrai','Avec qui il mange le midi ?|Avec ses collègues|Avec sa femme|Avec ses amis'],
+  p: 'Vous proposez à un(e) ami(e) une sortie ce week-end. Écrivez-lui un message : proposez une activité, dites quand et à quelle heure vous vous retrouvez, et dites ce que vous faites souvent le week-end. (40 mots minimum)',
+  m: 'Salut Leïla ! Ça va ? Samedi soir, on va au cinéma ? On se retrouve à 20 h devant le cinéma. Le week-end, je sors souvent avec mes amis et je fais parfois du sport. Ça te dit ? À bientôt, Karim' },
+{ t: 'Examen n° 3 · description, objets, révision',
+  txt: 'Casting pour la série « Les voisins » : nous cherchons 3 acteurs. Léa (22 ans) : elle est grande et mince, elle a les cheveux longs et blonds et les yeux bleus. Elle est dynamique et sociable. Marc (45 ans) : il est petit, il a la barbe et les cheveux gris. Il est calme et sérieux. Hugo (30 ans) : il est grand et brun, il a la moustache. Il est drôle et bavard. Il fait du jogging tous les matins. Casting : le 5 et le 6 mars. Envoyez votre photo à l’adresse : voisins@mail.fr',
+  v: ['Il n’a pas de cheveux : il est ......|chauve','Le contraire de « gros » : ......|mince','Elle étudie beaucoup, elle est très ......|sérieuse','Il parle peu et il n’aime pas les groupes : il est ......|timide','Un cadre photo peut être carré, rond ou ......|rectangulaire','Pour porter mes affaires de sport, j’ai un ......|sac de sport','Après juin, il y a ......|juillet','Je prends mon ...... à 7 h : café, pain et beurre.|petit déjeuner'],
+  g: ['un manteau long / une robe (long) ......|longue','des filles (sympathique) ......|sympathiques','une amie (courageux) ......|courageuse','Elle a une valise. (grande) → écrivez la phrase :|Elle a une grande valise.','Nous aimons les objets. (modernes) → écrivez la phrase :|Nous aimons les objets modernes.','...... objet est utile. (ce / cet / cette / ces)|Cet','...... baskets sont belles. (ce / cet / cette / ces)|Ces','Ce soir, nous (sortir) ...... avec des amis. [futur proche]|allons sortir','Tu (se promener) ...... avec ton chien ? [futur proche]|vas te promener','Ils (acheter) ...... des places. [passé récent]|viennent d’acheter','Elle (partir) ...... . [passé récent]|vient de partir','Elle (dormir) ...... peu. [présent]|dort','Vous (mettre) ...... un costume. [présent]|mettez','Je (se maquiller) ...... le matin. [présent]|me maquille','Une enceinte sert à ...... de la musique. (écouter)|écouter','Mettez à la forme négative : Il aime le shopping.|Il n’aime pas le shopping.'],
+  r: ['Combien d’acteurs on cherche ?|Trois|Deux|Quatre','Quel est le titre de la série ?|Les voisins|L’anniversaire|Le casting','Quelle est la couleur des cheveux de Léa ?|Blonds|Bruns|Gris','Vrai ou faux ? Marc est timide.|Faux|Vrai','Quel est le caractère de Hugo ?|Drôle et bavard|Calme et sérieux|Dynamique et sociable','Que fait Hugo tous les matins ?|Du jogging|De la cuisine|Du dessin','Quand est le casting ?|Le 5 et le 6 mars|Le 12 et le 13 février|Le 1er septembre','Qu’est-ce qu’il faut envoyer ?|Sa photo|Un e-mail|Une lettre'],
+  p: 'Vous présentez un(e) ami(e) sur un site Internet. Décrivez son physique (taille, cheveux, yeux) et son caractère, puis dites deux activités que vous faites souvent ensemble. (40 mots minimum)',
+  m: 'Je présente mon ami Yanis. Il est grand et mince. Il a les cheveux courts et noirs et les yeux marron. Il est drôle, gentil et sociable. Nous faisons souvent du jogging et nous allons au cinéma le samedi. C’est un ami formidable !' }
+];
+const norm = x => x.toLowerCase().replace(/[’‘`]/g, "'").replace(/\s+/g, ' ').replace(/[.!?\s]+$/, '').trim();
+const EKEY = 'fr-a1-exams';
+const bestEx = () => { try { return JSON.parse(localStorage.getItem(EKEY) || '{}'); } catch (e) { return {}; } };
+let lastFocusedInput = null;
+document.addEventListener('focusin', e => { if (e.target.matches('input.tx, textarea.tx')) lastFocusedInput = e.target; });
+
+function renderExams() {
+  const b = bestEx();
+  app.innerHTML = `<h1>Examens <small>آزمون نهایی</small></h1><p class="hint" style="margin:0 0 14px">هر آزمون: واژگان (۸) + گرامر (۱۶) + درک مطلب (۸) = ۳۲ نمرهٔ خودکار. برای تایپ آسان حروف فرانسوی از نوار کمکی پایین صفحه استفاده کنید.</p>`
+    + EXAMS.map((e, i) => `<button class="btn pri" style="width:100%;margin-bottom:10px" data-ex="${i}">${e.t}${b[i] != null ? ` — بهترین: ${b[i]}/32` : ''}</button>`).join('');
+}
+function runExam(i) {
+  const e = EXAMS[i];
+  const inp = (a, k) => a.map((q, n) => `<div class="qi"><label>${n + 1 + k}. ${esc(q.split('|')[0])}</label><input class="tx" id="x${n + k}" autocapitalize="off" autocomplete="off" spellcheck="false" dir="ltr"></div>`).join('');
+  app.innerHTML = `<h1>${e.t.split(' · ')[0]} <small>۶۰ دقیقه</small></h1>
+  <p class="sec">Exercice 1 · Vocabulaire (8)</p>${inp(e.v, 0)}
+  <p class="sec">Exercice 2 · Grammaire (16)</p>${inp(e.g, 8)}
+  <p class="sec">Exercice 3 · Compréhension écrite (8)</p><div class="txt fr">${esc(e.txt)}</div>
+  ${e.r.map((q, n) => { const [t, ...o] = q.split('|'); return `<div class="qi"><label>${n + 25}. ${esc(t)}</label>${shuffle(o).map(v => `<label class="ro"><input type="radio" name="r${n}" value="${esc(v)}"> ${esc(v)}</label>`).join('')}</div>`; }).join('')}
+  <p class="sec">Exercice 4 · Production écrite</p><p style="direction:ltr;line-height:1.6">${esc(e.p)}</p>
+  <textarea class="tx" id="pw" rows="6" dir="ltr" spellcheck="false"></textarea><p class="hint" id="wc" style="margin:4px 0 14px">0 mots</p>
+  <div class="acc-bar" id="accBar">${['é','è','ê','ë','à','â','ç','î','ï','ô','ù','û','œ','’'].map(c => `<button type="button" data-ch="${c}">${c}</button>`).join('')}</div>
+  <div class="row"><button class="btn pri" id="fin">Terminer</button></div>`;
+  $('#pw').oninput = () => { const n = $('#pw').value.trim().split(/\s+/).filter(Boolean).length; $('#wc').textContent = n + ' mots'; };
+  $('#accBar').onclick = ev => {
+    const ch = ev.target.dataset.ch;
+    if (!ch || !lastFocusedInput) return;
+    const el = lastFocusedInput, s = el.selectionStart, end = el.selectionEnd;
+    el.value = el.value.slice(0, s) + ch + el.value.slice(end);
+    el.focus(); el.setSelectionRange(s + 1, s + 1);
+    el.dispatchEvent(new Event('input'));
+  };
+  $('#fin').onclick = () => finishExam(i);
+}
+function finishExam(i) {
+  const e = EXAMS[i]; let sc = 0; const bad = [];
+  [...e.v, ...e.g].forEach((q, n) => {
+    const [p, a] = q.split('|'); const val = $('#x' + n).value;
+    if (norm(val) === norm(a)) sc++; else bad.push(`${n + 1}. ${esc(p)}<br>✘ ${esc(val) || '—'} → <b>${esc(a)}</b>`);
+  });
+  e.r.forEach((q, n) => {
+    const [t, ok] = q.split('|'); const c = document.querySelector(`input[name="r${n}"]:checked`);
+    if (c && c.value === ok) sc++; else bad.push(`${n + 25}. ${esc(t)}<br>✘ ${c ? esc(c.value) : '—'} → <b>${esc(ok)}</b>`);
+  });
+  const b = bestEx(); if (b[i] == null || sc > b[i]) { b[i] = sc; try { localStorage.setItem(EKEY, JSON.stringify(b)); } catch (x) {} } updateProg();
+  const my = $('#pw').value.trim();
+  app.innerHTML = `<h1>${e.t.split(' · ')[0]} <small>نتیجه</small></h1><p class="score fr">${sc} / 32</p>
+  <p style="text-align:center;color:var(--mute)">${sc >= 26 ? 'عالی! Très bien !' : sc >= 19 ? 'خوب است؛ بخش‌های اشتباه را در درس‌ها مرور کنید.' : 'گرامر و واژگان را دوباره مرور کنید و دوباره تلاش کنید.'}</p>
+  ${bad.length ? `<p class="sec">پاسخ‌های اشتباه (${bad.length})</p>${bad.map(x => `<div class="bad">${x}</div>`).join('')}` : ''}
+  <p class="sec">Production écrite · نمونه</p>
+  ${my ? `<div class="txt">${esc(my)}</div>` : ''}<div class="txt fr" style="border-color:var(--ok)">${esc(e.m)}</div>
+  <div class="row"><button class="btn pri" id="bk">Autres examens</button></div>`;
+  $('#bk').onclick = renderExams;
+}
+app.addEventListener('click', e => { const b = e.target.closest('[data-ex]'); if (b) runExam(+b.dataset.ex); });
+
+const GK = 'fr-a1-g';
+let gdone = new Set(); try { gdone = new Set(JSON.parse(localStorage.getItem(GK) || '[]')); } catch (e) {}
+const saveG = () => { try { localStorage.setItem(GK, JSON.stringify([...gdone])); } catch (e) {} };
+function parts() { const b = bestEx(); return { v: W.reduce((a, w) => a + bx(w), 0) / (4 * W.length), g: gdone.size / MC.length, e: Object.values(b).reduce((a, x) => a + x, 0) / 96 }; }
+const pct = () => { const p = parts(); return (p.v + p.g + p.e) / 3 * 100; };
+function updateProg() { const x = pct(); $('#pgt').textContent = x.toFixed(1) + '%'; $('#pgb').style.width = x + '%'; }
+$('#pg').onclick = () => setView('stats');
+
+const EXPR = {
+'Prix · قیمت': 'C’est cher ≠ Ce n’est pas cher.=گران ≠ ارزان|C’est bon marché !=ارزان است!|C’est combien ?=چقدر است؟|Ça coûte 5 euros.=۵ یورو است.',
+'Taille · سایز': 'Vous faites quelle taille ? — Je fais du 38.=سایز لباس؟ — ۳۸|Tu chausses du combien ? — Je chausse du 39.=شمارهٔ کفش؟ — ۳۹|taille / pointure=taille برای لباس، pointure برای کفش',
+'Opinion · نظر دادن': 'C’est à la mode.=مد است|Il / Elle me plaît.=به من می‌چسبد|Je trouve ça joli.=به نظرم قشنگ است|Il / Elle te va bien.=به تو می‌آید|Quelle horreur !=چه افتضاحی!',
+'Utilité · کاربرد': 'Ça sert à quoi ?=به چه دردی می‌خورد؟|Ça sert à téléphoner.=برای تلفن کردن است|C’est très utile.=خیلی کاربردی است',
+'Objet · توصیف شیء': 'Il est carré / rond / rectangulaire.=مربعی / گرد / مستطیلی|Il est léger ≠ lourd.=سبک ≠ سنگین|Il est en cuir / en coton.=چرمی / نخی',
+'Heure · ساعت': 'Quelle heure est-il ?=ساعت چند است؟|Il est neuf heures et quart.=۹ و ربع|Il est dix heures moins le quart.=ربع به ۱۰|À quelle heure vous rentrez ?=چه ساعتی برمی‌گردید؟',
+'Sortie · دعوت': 'On sort ce soir ? Ça te dit ?=امشب بیرون برویم؟ نظرت چیه؟|D’accord ! Pourquoi pas ! Avec plaisir !=قبول! چرا که نه! با کمال میل!|Je ne peux pas, je suis désolé(e).=نمی‌توانم، متأسفم',
+'Personne · توصیف آدم‌ها': 'Il est brun. = Il a les cheveux bruns.=موهایش قهوه‌ای تیره است|Elle a les yeux verts.=چشمانش سبز است|Il est chauve. Il a la barbe.=طاس است. ریش دارد|Pourquoi on aime Paul ? Parce qu’il est gentil.=چرا پل را دوست داریم؟ چون مهربان است',
+'Message · نوشتن پیام': 'Salut ! Ça va ?=سلام! خوبی؟|Je t’écris pour…=برایت می‌نویسم تا…|À très vite ! / Bises.=به‌زودی می‌بینمت! / بوس|Cordialement,=با احترام (رسمی)'
+};
+const TX = [
+['Vinted · La mode est à nous','Vinted est une application pour acheter ou vendre des vêtements et des accessoires d’occasion. C’est facile et ce n’est pas cher : ma robe noire et ma jupe bleue coûtent 5 €, ma veste en cuir 50 €.','وینتد اپلیکیشنی برای خرید و فروش لباس و اکسسوری دست‌دوم است. ساده و ارزان است: پیراهن مشکی و دامن آبی من ۵ یورو و کت چرمی‌ام ۵۰ یورو است.'],
+['Au fil des saisons · Atelier de couture','Atelier de couture et de tricot. Cours du 1er septembre au 30 juillet. Vous allez apprendre, vous allez créer ! Venez nombreux !','کارگاه خیاطی و بافندگی. کلاس‌ها از ۱ سپتامبر تا ۳۰ ژوئیه. یاد می‌گیرید و خلق می‌کنید! پرشمار بیایید!'],
+['La cagnotte de Valentin','Valentin va avoir 30 ans. Il adore le tennis et les objets high-tech. Idées : une enceinte Bluetooth, une montre connectée, des écouteurs sans fil… Coline aime la montre : elle sert à téléphoner et à se repérer avec le GPS.','والنتین ۳۰ ساله می‌شود. تنیس و وسایل فناوری را دوست دارد. ایده‌ها: اسپیکر بلوتوثی، ساعت هوشمند، هدفون بی‌سیم… کولین ساعت را دوست دارد: برای تلفن و مسیریابی با GPS است.'],
+['Personnaliser les objets','Les objets du quotidien (coque de téléphone, sac à dos, étui pour tablette) ne sont pas uniques. Aujourd’hui, on les personnalise : c’est original et pratique !','وسایل روزمره (قاب گوشی، کوله‌پشتی، کیف تبلت) منحصربه‌فرد نیستند. امروزه آن‌ها را شخصی‌سازی می‌کنند: خاص و کاربردی است!'],
+['Une journée active · Mathilde','Mathilde est journaliste sportive. Elle se réveille à 6 h 30, se promène avec son chien, puis travaille à la maison dès 9 h. L’après-midi, elle interviewe un sportif avec Romain, le cameraman. Elle se couche à 22 h 30, son mari vers minuit.','ماتیلد خبرنگار ورزشی است. ساعت ۶:۳۰ بیدار می‌شود، با سگش قدم می‌زند و از ۹ در خانه کار می‌کند. بعدازظهر با رومن، فیلمبردار، با یک ورزشکار مصاحبه می‌کند. ساعت ۲۲:۳۰ می‌خوابد و شوهرش حدود نیمه‌شب.'],
+['Idées de lecture · la BD','Quatre héros de BD francophone : Paul (Canada), gentil et calme, auteur de BD ; Joséphine (France), drôle, avec son chat ; Aya (Côte d’Ivoire), sérieuse, étudiante ; Lucky Luke (Belgique), cow-boy courageux.','چهار قهرمان کمیک فرانسوی‌زبان: پل (کانادا) مهربان و آرام؛ ژوزفین (فرانسه) بامزه با گربه‌اش؛ آیا (ساحل عاج) جدی و دانشجو؛ لوکی لوک (بلژیک) گاوچران شجاع.'],
+['Casting · « L’anniversaire »','Casting pour le film « L’anniversaire » : Arthur (23 ans, sociable), Marion (24 ans, bavarde), Patrick (50 ans, timide) et Martine (50 ans, dynamique). Casting les 12 et 13 février.','تست بازیگری فیلم «تولد»: آرتور (۲۳، اجتماعی)، ماریون (۲۴، پرحرف)، پاتریک (۵۰، خجالتی) و مارتین (۵۰، پرانرژی). ۱۲ و ۱۳ فوریه.']
+];
+let lview = 'expr';
+function renderRead() {
+  const seg = `<div class="seg"><button data-l="expr" class="${lview === 'expr' ? 'on' : ''}">Expressions · عبارت‌ها</button><button data-l="tx" class="${lview === 'tx' ? 'on' : ''}">Textes · متن‌ها</button></div>`;
+  const body = lview === 'expr'
+    ? Object.entries(EXPR).map(([k, v]) => `<details class="ls"><summary>${k}</summary><div class="lb rd">${v.split('|').map(x => { const [f, a] = x.split('='); return `<div class="rd-row"><div><p class="f fr">${esc(f)}</p><p class="a">${esc(a)}</p></div></div>`; }).join('')}</div></details>`).join('')
+    : TX.map(t => `<details class="ls"><summary>${t[0]}</summary><div class="lb rd"><p class="f fr" style="font-weight:400;line-height:1.75;margin-top:8px">${esc(t[1])}</p><p class="a">${esc(t[2])}</p></div></details>`).join('');
+  app.innerHTML = `<h1>Lire <small>عبارت‌ها و متن‌ها</small></h1>${seg}${body}`;
+}
+app.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (b) { lview = b.dataset.l; renderRead(); } });
+
+let gs = null;
+function startGram() {
+  const a = shuffle(MC.filter(x => gtopic === 'all' || x[0] === gtopic)).slice(0, 8).map(x => ({ k: 'mc', x }));
+  const b = (gtopic === 'all' ? shuffle(OR).slice(0, 2) : []).map(x => ({ k: 'or', x, bank: shuffle(x[1].split(' ').map((w, i) => ({ w, i }))), put: [], done: null }));
+  gs = { it: shuffle([...a, ...b]), i: 0, s: 0, pick: null };
+  renderGram();
+}
+function renderGram() {
+  if (gs.i >= gs.it.length) {
+    app.innerHTML = `<h1>Grammaire <small>پایان</small></h1>${GT()}${GP()}<p class="score fr">${gs.s} / ${gs.it.length}</p><p style="text-align:center;color:var(--mute)">${gs.s >= gs.it.length * .8 ? 'عالی! Bravo !' : 'بخش‌های اشتباه را در جزوه مرور کنید و دوباره تلاش کنید.'}</p><div class="row"><button class="btn pri" id="ag">Recommencer</button></div>`;
+    $('#ag').onclick = startGram; return;
+  }
+  const it = gs.it[gs.i], head = `<h1>Grammaire <small>${gs.i + 1} / ${gs.it.length}</small></h1>${GT()}${GP()}<div class="bar"><i style="width:${gs.i / gs.it.length * 100}%"></i></div>`;
+  const nx = `<div class="row"><button class="btn pri" id="nx">${gs.i === gs.it.length - 1 ? 'Résultat' : 'Suivant'}</button></div>`;
+  const go = () => { gs.i++; gs.pick = null; renderGram(); };
+  if (it.k === 'mc') {
+    const [t, q, o, a, e] = it.x, d = gs.pick !== null;
+    const filled = d ? q.replace('___', `<u>${esc(o[a])}</u>`) : q.replace('___', '<u></u>');
+    app.innerHTML = `${head}<div class="stage" style="cursor:default"><span class="gt">${t}</span><p class="sent fr">${filled}</p></div>
+    <div class="opts">${o.map((v, k) => `<button class="opt ltr ${d ? (k === a ? 'ok' : k === gs.pick ? 'no' : '') : ''}" data-k="${k}" ${d ? 'disabled' : ''}>${esc(v)}</button>`).join('')}</div>${d ? `<div class="expl">${e}</div>${nx}` : ''}`;
+    document.querySelectorAll('.opt').forEach(b => b.onclick = () => { gs.pick = +b.dataset.k; if (gs.pick === a) { gs.s++; gdone.add(q); saveG(); updateProg(); } renderGram(); });
+  } else {
+    const [fa, s] = it.x, d = it.done !== null;
+    app.innerHTML = `${head}<div class="stage" style="cursor:default;min-height:130px"><span class="gt">Remettez dans l’ordre</span><p class="trans fa" style="margin:0;font-size:22px">${fa}</p></div>
+    <div class="slot">${it.put.map(p => `<button class="chip fr" data-r="${p.i}" ${d ? 'disabled' : ''}>${esc(p.w)}</button>`).join('')}</div>
+    <div class="bank">${it.bank.filter(b => !it.put.includes(b)).map(b => `<button class="chip fr" data-a="${b.i}">${esc(b.w)}</button>`).join('')}</div>
+    ${d ? `<div class="expl" style="direction:ltr">${it.done ? '✔ ' : '✘ '}<b class="fr">${esc(s)}.</b></div>${nx}` : `<div class="row"><button class="btn pri" id="vf" ${it.put.length === it.bank.length ? '' : 'disabled'}>Vérifier</button></div>`}`;
+    document.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { it.put.push(it.bank.find(x => x.i === +b.dataset.a)); renderGram(); });
+    document.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { it.put = it.put.filter(x => x.i !== +b.dataset.r); renderGram(); });
+    if (!d) $('#vf').onclick = () => { it.done = it.put.map(p => p.w).join(' ') === s; if (it.done) gs.s++; renderGram(); };
+  }
+  if ($('#nx')) $('#nx').onclick = go;
+}
+
+renderHome();
+</script>
+</body>
+</html>
